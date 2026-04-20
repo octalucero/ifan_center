@@ -1,0 +1,6 @@
+.env
+node_modules/
+data/catalog.xlsx
+*.log
+coverage/
+.DS_Store
